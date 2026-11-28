@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,7 +13,8 @@
     <!-- Google Fonts: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 
     <!-- Estilos compilados (Tailwind CSS + Personalizaciones) -->
     <link rel="stylesheet" href="styles.css">
@@ -20,14 +22,18 @@
     <!-- Cloudflare Turnstile -->
     <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
-<body class="font-sans min-h-screen flex flex-col justify-between relative text-slate-700 selection:bg-brand-600 selection:text-white">
+
+<body
+    class="font-sans min-h-screen flex flex-col justify-between relative text-slate-700 selection:bg-brand-600 selection:text-white">
 
     <!-- Capa de fondo Aurora Degradado Estático -->
     <div class="aurora-mesh-bottom" aria-hidden="true"></div>
 
     <!-- Toast Notification Box -->
-    <div id="toast" class="fixed top-5 right-5 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-3 glass-strong text-ink px-5 py-3.5 rounded-2xl">
-        <div id="toast-icon-wrapper" class="w-8 h-8 rounded-full bg-emerald-100/80 text-emerald-600 flex items-center justify-center shrink-0">
+    <div id="toast"
+        class="fixed top-5 right-5 z-50 transform translate-x-full opacity-0 transition-all duration-300 pointer-events-none flex items-center gap-3 glass-strong text-ink px-5 py-3.5 rounded-2xl">
+        <div id="toast-icon-wrapper"
+            class="w-8 h-8 rounded-full bg-emerald-100/80 text-emerald-600 flex items-center justify-center shrink-0">
             <span id="toast-icon" class="flex items-center justify-center"></span>
         </div>
         <span id="toast-message" class="text-sm font-semibold text-ink">Notificación</span>
@@ -38,17 +44,27 @@
         <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
             <!-- Logo SVG -->
             <a href="#" class="flex items-center group" aria-label="MiAppIdeal - Inicio">
-                <img src="logotipo.svg" alt="MiAppIdeal" class="h-10 w-auto group-hover:scale-[1.1] transition-transform drop-shadow-sm">
+                <img src="logotipo.svg" alt="MiAppIdeal"
+                    class="h-10 w-auto group-hover:scale-[1.1] transition-transform drop-shadow-sm">
             </a>
 
             <!-- Navigation Actions -->
             <div class="flex items-center gap-4">
-                <a href="#muro" class="text-sm font-semibold text-ink/70 hover:text-brand-700 transition-colors flex items-center gap-2">
-                    <svg class="w-4 h-4 text-brand-500" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9 2 2 4-4" /></svg>
+                <a href="#muro"
+                    class="text-sm font-semibold text-ink/70 hover:text-brand-700 transition-colors flex items-center gap-2">
+                    <svg class="w-4 h-4 text-brand-500" fill="none" viewBox="0 0 24 24" stroke-width="2"
+                        stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2m-6 9 2 2 4-4" />
+                    </svg>
                     <span>Necesidades</span>
                 </a>
-                <a href="#formulario" class="bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-all shadow-lg shadow-brand-600/25 hover:shadow-brand-600/40 hidden sm:inline-flex items-center gap-2">
-                    <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                <a href="#formulario"
+                    class="bg-brand-600 hover:bg-brand-700 text-white text-sm font-semibold px-4 py-2 rounded-xl transition-all shadow-lg shadow-brand-600/25 hover:shadow-brand-600/40 hidden sm:inline-flex items-center gap-2">
+                    <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor"
+                        aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                    </svg>
                     <span>Contar mi necesidad</span>
                 </a>
             </div>
@@ -60,9 +76,12 @@
         <section id="formulario" class="relative pt-10 pb-16 md:pt-16 md:pb-20 px-4 sm:px-6 max-w-5xl mx-auto">
             <!-- Capas decorativas con parallax -->
             <div class="pointer-events-none absolute inset-0 overflow-hidden" aria-hidden="true">
-                <div data-parallax="-0.08" class="absolute -top-16 left-[6%] h-64 w-64 rounded-full bg-indigo-400/20 blur-3xl"></div>
-                <div data-parallax="0.06" class="absolute top-40 right-[4%] h-72 w-72 rounded-full bg-fuchsia-400/15 blur-3xl"></div>
-                <div data-parallax="-0.04" class="absolute bottom-0 left-1/3 h-56 w-56 rounded-full bg-sky-400/15 blur-3xl"></div>
+                <div data-parallax="-0.08"
+                    class="absolute -top-16 left-[6%] h-64 w-64 rounded-full bg-indigo-400/20 blur-3xl"></div>
+                <div data-parallax="0.06"
+                    class="absolute top-40 right-[4%] h-72 w-72 rounded-full bg-fuchsia-400/15 blur-3xl"></div>
+                <div data-parallax="-0.04"
+                    class="absolute bottom-0 left-1/3 h-56 w-56 rounded-full bg-sky-400/15 blur-3xl"></div>
             </div>
 
             <div class="relative text-center max-w-3xl mx-auto mb-8">
@@ -70,7 +89,8 @@
                     ¿Qué tarea de tu día debería ser más fácil?
                 </h1>
                 <p class="text-base sm:text-lg text-slate-600 font-medium max-w-2xl mx-auto leading-relaxed">
-                    No tienes que inventar nada. Solo cuéntanos qué te quita tiempo o te frustra en tu rutina; nosotros buscamos cómo convertirlo en una app sencilla.
+                    Cuéntanos qué te quita tiempo, que te parece repetitivo o te complica tu rutina; nosotros
+                    buscamos cómo convertirlo en una app sencilla.
                 </p>
             </div>
 
@@ -80,13 +100,10 @@
                     <!-- Field 1 -->
                     <div>
                         <label for="necesidadText" class="block text-sm font-bold text-ink mb-2">
-                            ¿Qué te gustaría poder hacer desde tu celular sin complicarte? <span class="text-rose-500">*</span>
+                            ¿Qué te gustaría poder hacer desde tu celular sin complicarte? <span
+                                class="text-rose-500">*</span>
                         </label>
-                        <textarea
-                            id="necesidadText"
-                            name="necesidadText"
-                            required
-                            rows="3"
+                        <textarea id="necesidadText" name="necesidadText" required rows="3"
                             class="w-full bg-white/60 border border-white/80 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15 rounded-2xl px-4 py-3.5 text-sm text-ink placeholder-slate-400 outline-none transition-all resize-y leading-relaxed"
                             placeholder='Ej: "Organizar mis siembras sin crear cuentas ni hacer cálculos, algo simple casi como un juego..."'></textarea>
                     </div>
@@ -94,12 +111,10 @@
                     <!-- Field 2 -->
                     <div>
                         <label for="molestiaActual" class="block text-sm font-bold text-ink mb-2">
-                            ¿Qué es lo que más te molesta de cómo lo haces hoy? <span class="text-slate-400 font-normal">(Opcional)</span>
+                            ¿Qué es lo que más te molesta de cómo lo haces hoy? <span
+                                class="text-slate-400 font-normal">(Opcional)</span>
                         </label>
-                        <input
-                            type="text"
-                            id="molestiaActual"
-                            name="molestiaActual"
+                        <input type="text" id="molestiaActual" name="molestiaActual"
                             class="w-full bg-white/60 border border-white/80 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15 rounded-2xl px-4 py-3 text-sm text-ink placeholder-slate-400 outline-none transition-all"
                             placeholder='Ej: "Pierdo tiempo anotando en libretas o usando hojas de cálculo complicadas."'>
                     </div>
@@ -107,32 +122,36 @@
                     <!-- Field 3 -->
                     <div>
                         <label for="userEmail" class="block text-sm font-bold text-ink mb-2">
-                            Tu correo (si quieres probarla cuando exista) <span class="text-slate-400 font-normal">(Opcional)</span>
+                            Tu correo (si quieres probarla cuando exista) <span
+                                class="text-slate-400 font-normal">(Opcional)</span>
                         </label>
-                        <input
-                            type="email"
-                            id="userEmail"
-                            name="userEmail"
+                        <input type="email" id="userEmail" name="userEmail"
                             class="w-full bg-white/60 border border-white/80 focus:border-brand-500 focus:bg-white focus:ring-4 focus:ring-brand-500/15 rounded-2xl px-4 py-3 text-sm text-ink placeholder-slate-400 outline-none transition-all"
                             placeholder="tu@correo.com (Opcional)">
                     </div>
 
                     <!-- Cloudflare Turnstile Widget (Invisible) -->
-                    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGOVnoir9l122woz" data-theme="light" data-language="es"></div>
+                    <div class="cf-turnstile" data-sitekey="0x4AAAAAAGOVnoir9l122woz" data-theme="light"
+                        data-language="es"></div>
 
                     <!-- Submit Button -->
-                    <button
-                        type="submit"
+                    <button type="submit"
                         class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-4 px-6 rounded-2xl transition-all duration-200 shadow-lg shadow-brand-600/30 hover:shadow-brand-600/45 flex items-center justify-center gap-2.5 text-base active:scale-[0.99] mt-2">
-                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" /></svg>
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                            aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M6 12 3.269 3.125A59.769 59.769 0 0 1 21.485 12 59.768 59.768 0 0 1 3.27 20.875L5.999 12Zm0 0h7.5" />
+                        </svg>
                         <span>Enviar mi necesidad</span>
                     </button>
 
                     <p class="text-xs text-center text-slate-500 leading-relaxed pt-1">
-                        Esto es un buzón público de necesidades. Al enviar, permites que cualquier desarrollador use este caso para crear una solución.
+                        Esto es un buzón público de necesidades. Al enviar, permites que cualquier desarrollador use
+                        este caso para crear una solución.
                     </p>
                     <p class="text-[11px] text-center text-slate-400 leading-relaxed">
-                        Protegido contra spam con Cloudflare Turnstile. Consulta nuestra <a href="/privacidad.html" class="underline hover:text-slate-600 transition-colors">Política de Privacidad</a>.
+                        Protegido contra spam con Cloudflare Turnstile. Consulta nuestra <a href="/privacidad.html"
+                            class="underline hover:text-slate-600 transition-colors">Política de Privacidad</a>.
                     </p>
                 </form>
             </div>
@@ -141,8 +160,10 @@
         <!-- Cómo Funciona -->
         <section class="relative py-14 px-4 sm:px-6 overflow-hidden">
             <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-                <div data-parallax="0.05" class="absolute top-0 left-[10%] h-52 w-52 rounded-full bg-violet-400/15 blur-3xl"></div>
-                <div data-parallax="-0.06" class="absolute bottom-0 right-[8%] h-60 w-60 rounded-full bg-blue-400/15 blur-3xl"></div>
+                <div data-parallax="0.05"
+                    class="absolute top-0 left-[10%] h-52 w-52 rounded-full bg-violet-400/15 blur-3xl"></div>
+                <div data-parallax="-0.06"
+                    class="absolute bottom-0 right-[8%] h-60 w-60 rounded-full bg-blue-400/15 blur-3xl"></div>
             </div>
 
             <div class="relative max-w-5xl mx-auto">
@@ -152,30 +173,51 @@
                 </div>
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
                     <!-- Step 1 -->
-                    <div class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-white/90 text-brand-600 shadow-md shadow-brand-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
-                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a.75.75 0 0 1-1.074-.775 5.978 5.978 0 0 1 1.2-2.883C4.167 15.908 3 14.07 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z" /></svg>
+                    <div
+                        class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-white/90 text-brand-600 shadow-md shadow-brand-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M8.625 12a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H8.25m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0H12m4.125 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 0 1-2.555-.337A5.972 5.972 0 0 1 5.41 20.97a.75.75 0 0 1-1.074-.775 5.978 5.978 0 0 1 1.2-2.883C4.167 15.908 3 14.07 3 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25Z" />
+                            </svg>
                         </div>
                         <h3 class="font-bold text-ink mb-2 text-base">1. Cuenta tu situación</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Describe qué te complica el día sin crear cuenta ni diseñar nada.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed">Describe qué te complica el día sin crear
+                            cuenta ni diseñar nada.</p>
                     </div>
 
                     <!-- Step 2 -->
-                    <div class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-white/90 text-emerald-600 shadow-md shadow-emerald-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
-                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M15.042 21.672 13.684 16.6m0 0-2.51 2.225.569-9.47 5.227 7.917-3.286-.672ZM12 2.25V4.5m5.834.166-1.591 1.591M20.25 10.5H18M7.757 14.743l-1.59 1.59M6 10.5H3.75m4.007-4.243-1.59-1.59" /></svg>
+                    <div
+                        class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-white/90 text-emerald-600 shadow-md shadow-emerald-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M15.042 21.672 13.684 16.6m0 0-2.51 2.225.569-9.47 5.227 7.917-3.286-.672ZM12 2.25V4.5m5.834.166-1.591 1.591M20.25 10.5H18M7.757 14.743l-1.59 1.59M6 10.5H3.75m4.007-4.243-1.59-1.59" />
+                            </svg>
                         </div>
                         <h3 class="font-bold text-ink mb-2 text-base">2. Suma tu voto</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Si ves una necesidad que también vives, apóyala con un clic.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed">Si ves una necesidad que también vives,
+                            apóyala con un clic.</p>
                     </div>
 
                     <!-- Step 3 -->
-                    <div class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
-                        <div class="w-12 h-12 rounded-2xl bg-white/90 text-amber-600 shadow-md shadow-amber-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
-                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" /></svg>
+                    <div
+                        class="glass p-6 rounded-2xl text-center group hover:-translate-y-1 hover:shadow-xl transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-2xl bg-white/90 text-amber-600 shadow-md shadow-amber-500/10 flex items-center justify-center text-xl font-bold mb-4 mx-auto group-hover:scale-110 transition-transform">
+                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"
+                                aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M10.5 1.5H8.25A2.25 2.25 0 0 0 6 3.75v16.5a2.25 2.25 0 0 0 2.25 2.25h7.5A2.25 2.25 0 0 0 18 20.25V3.75a2.25 2.25 0 0 0-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3" />
+                            </svg>
                         </div>
                         <h3 class="font-bold text-ink mb-2 text-base">3. Soluciones reales</h3>
-                        <p class="text-sm text-slate-600 leading-relaxed">Los problemas más repetidos inspiran apps sencillas hechas para resolverlos.</p>
+                        <p class="text-sm text-slate-600 leading-relaxed">Los problemas más repetidos inspiran apps
+                            sencillas hechas para resolverlos.</p>
                     </div>
                 </div>
             </div>
@@ -184,8 +226,10 @@
         <!-- Muro de Necesidades -->
         <section id="muro" class="relative py-16 px-4 sm:px-6 max-w-5xl mx-auto">
             <div class="pointer-events-none absolute inset-0 overflow-hidden -z-0" aria-hidden="true">
-                <div data-parallax="0.07" class="absolute top-10 right-[10%] h-56 w-56 rounded-full bg-fuchsia-400/15 blur-3xl"></div>
-                <div data-parallax="-0.05" class="absolute bottom-20 left-[4%] h-64 w-64 rounded-full bg-indigo-400/15 blur-3xl"></div>
+                <div data-parallax="0.07"
+                    class="absolute top-10 right-[10%] h-56 w-56 rounded-full bg-fuchsia-400/15 blur-3xl"></div>
+                <div data-parallax="-0.05"
+                    class="absolute bottom-20 left-[4%] h-64 w-64 rounded-full bg-indigo-400/15 blur-3xl"></div>
             </div>
 
             <div class="relative">
@@ -194,21 +238,26 @@
                         <h2 class="text-2xl sm:text-3xl font-extrabold text-ink tracking-tight">
                             Lo que la gente necesita resolver hoy
                         </h2>
-                        <p class="text-sm text-slate-600 mt-1 font-medium">Explora situaciones reales enviadas por personas de la comunidad.</p>
+                        <p class="text-sm text-slate-600 mt-1 font-medium">Explora situaciones reales enviadas por
+                            personas de la comunidad.</p>
                     </div>
 
                     <!-- Filters (Glass) -->
                     <div class="flex flex-wrap items-center gap-1.5 glass p-1.5 rounded-2xl text-xs font-semibold">
-                        <button onclick="setFilter('mas-repetidas')" id="btn-mas-repetidas" class="filter-btn px-3.5 py-2 rounded-xl transition-all bg-brand-600 text-white shadow-md shadow-brand-600/25">
+                        <button onclick="setFilter('mas-repetidas')" id="btn-mas-repetidas"
+                            class="filter-btn px-3.5 py-2 rounded-xl transition-all bg-brand-600 text-white shadow-md shadow-brand-600/25">
                             Más repetidas
                         </button>
-                        <button onclick="setFilter('recientes')" id="btn-recientes" class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
+                        <button onclick="setFilter('recientes')" id="btn-recientes"
+                            class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
                             Recientes
                         </button>
-                        <button onclick="setFilter('en-desarrollo')" id="btn-en-desarrollo" class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
+                        <button onclick="setFilter('en-desarrollo')" id="btn-en-desarrollo"
+                            class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
                             En desarrollo
                         </button>
-                        <button onclick="setFilter('lanzada')" id="btn-lanzada" class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
+                        <button onclick="setFilter('lanzada')" id="btn-lanzada"
+                            class="filter-btn px-3.5 py-2 rounded-xl transition-all text-ink/70 hover:text-ink hover:bg-white/60">
                             Lanzadas
                         </button>
                     </div>
@@ -221,14 +270,20 @@
 
                 <!-- Empty State -->
                 <div id="emptyState" class="hidden text-center py-12 glass border-dashed rounded-2xl">
-                    <svg class="w-10 h-10 text-slate-400 mb-3 mx-auto" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 0 0-1.883 2.542l.857 6a2.25 2.25 0 0 0 2.227 1.932H19.05a2.25 2.25 0 0 0 2.227-1.932l.857-6a2.25 2.25 0 0 0-1.883-2.542m-16.5 0V6A2.25 2.25 0 0 1 6 3.75h3.879a1.5 1.5 0 0 1 1.06.44l2.122 2.12a1.5 1.5 0 0 0 1.06.44H18A2.25 2.25 0 0 1 20.25 9v.776" /></svg>
-                    <p class="text-slate-600 text-sm font-semibold">No hay publicaciones en este filtro en este momento.</p>
+                    <svg class="w-10 h-10 text-slate-400 mb-3 mx-auto" fill="none" viewBox="0 0 24 24"
+                        stroke-width="1.5" stroke="currentColor" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M3.75 9.776c.112-.017.227-.026.344-.026h15.812c.117 0 .232.009.344.026m-16.5 0a2.25 2.25 0 0 0-1.883 2.542l.857 6a2.25 2.25 0 0 0 2.227 1.932H19.05a2.25 2.25 0 0 0 2.227-1.932l.857-6a2.25 2.25 0 0 0-1.883-2.542m-16.5 0V6A2.25 2.25 0 0 1 6 3.75h3.879a1.5 1.5 0 0 1 1.06.44l2.122 2.12a1.5 1.5 0 0 0 1.06.44H18A2.25 2.25 0 0 1 20.25 9v.776" />
+                    </svg>
+                    <p class="text-slate-600 text-sm font-semibold">No hay publicaciones en este filtro en este momento.
+                    </p>
                 </div>
 
                 <div class="mt-12 text-center pt-8 border-t border-white/70">
                     <p class="text-slate-600 text-sm font-medium">
                         ¿Tu situación no está aquí?
-                        <a href="#formulario" class="text-brand-600 hover:text-brand-700 font-bold underline underline-offset-4 ml-1 transition-colors">
+                        <a href="#formulario"
+                            class="text-brand-600 hover:text-brand-700 font-bold underline underline-offset-4 ml-1 transition-colors">
                             Sube y cuéntanos qué te gustaría facilitar.
                         </a>
                     </p>
@@ -238,14 +293,18 @@
     </main>
 
     <!-- Footer oscuro con logotipo blanco -->
-    <footer class="relative mt-8 bg-ink text-slate-300 pt-12 pb-8 px-4 sm:px-6 border-t border-white/10 overflow-hidden">
+    <footer
+        class="relative mt-8 bg-ink text-slate-300 pt-12 pb-8 px-4 sm:px-6 border-t border-white/10 overflow-hidden">
         <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-            <div class="absolute -top-24 left-1/2 -translate-x-1/2 h-64 w-[42rem] rounded-full bg-brand-500/20 blur-3xl"></div>
+            <div
+                class="absolute -top-24 left-1/2 -translate-x-1/2 h-64 w-[42rem] rounded-full bg-brand-500/20 blur-3xl">
+            </div>
         </div>
 
         <div class="relative max-w-5xl mx-auto space-y-6">
             <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
-                <img src="logotipo_b.svg" alt="MiAppIdeal" class="h-10 w-auto"> <img src="start-it.svg" alt="Start-It" class="h-12 w-auto">
+                <img src="logotipo_b.svg" alt="MiAppIdeal" class="h-10 w-auto"> <img src="start-it.svg" alt="Start-It"
+                    class="h-12 w-auto">
                 <p class="text-xs text-slate-400 font-medium">
                     Plataforma abierta para detectar y resolver dolores cotidianos.
                 </p>
@@ -255,14 +314,19 @@
 
             <div class="bg-white/5 border border-white/10 p-4 rounded-2xl backdrop-blur-sm">
                 <p class="text-xs text-slate-300 leading-relaxed">
-                    <strong class="text-white font-bold">Sobre las necesidades enviadas:</strong> MiAppIdeal recopila problemas cotidianos para inspirar herramientas útiles. Al compartir tu situación, aceptas que es información pública y que cualquier persona o equipo puede construir una aplicación para resolverla, sin compromisos comerciales ni derechos de exclusividad.
+                    <strong class="text-white font-bold">Sobre las necesidades enviadas:</strong> MiAppIdeal recopila
+                    problemas cotidianos para inspirar herramientas útiles. Al compartir tu situación, aceptas que es
+                    información pública y que cualquier persona o equipo puede construir una aplicación para resolverla,
+                    sin compromisos comerciales ni derechos de exclusividad.
                 </p>
             </div>
 
-            <div class="text-center pt-2 flex flex-col sm:flex-row items-center justify-center gap-2 text-xs text-slate-500 font-medium">
+            <div
+                class="text-center pt-2 flex flex-col sm:flex-row items-center justify-center gap-2 text-xs text-slate-500 font-medium">
                 <span>&copy; <span id="currentYear"></span> MiAppIdeal. Todos los derechos reservados.</span>
                 <span class="hidden sm:inline">&bull;</span>
-                <a href="/privacidad.html" class="underline hover:text-slate-300 transition-colors">Política de Privacidad</a>
+                <a href="/privacidad.html" class="underline hover:text-slate-300 transition-colors">Política de
+                    Privacidad</a>
             </div>
         </div>
     </footer>
@@ -270,9 +334,9 @@
     <!-- JavaScript App Logic -->
     <script>
         const SVGS = {
-            spinner: '<svg class="animate-spin w-8 h-8 text-brand-500 mb-3" fill="none" viewBox="0 0 24 24" aria-hidden="true"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>',
-            spinnerBtn: '<svg class="animate-spin w-4 h-4 text-white inline-block" fill="none" viewBox="0 0 24 24" aria-hidden="true"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>',
-            alertTriangle: '<svg class="w-8 h-8 text-amber-500 mb-3 mx-auto" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" /></svg>',
+            spinner: '<svg  ass="animate-spin w-8 h-8 text-brand-500 mb-3" fill="none" viewBox="0 0 24 24" aria-hidden="true"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>',
+            spinnerBtn: '<svg class="animate-spin w-4 h-4 text-white inline-block" fill="none" viewBox="0 0 24 24" aria-hidden="true"><circle class="opacity-25" cx="12""12" r="10" stroke="currentColor" stroke-width="4"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>',
+            alertTriangle: '<svg class="w-8 h-8 text-amber-500 mb-3 mx-auto" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColorn="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m-9.303 3.376c-.866 1.5.217 3.374 1.948 3.374h14.71c1.73 0 2.813-1.874 1.948-3.374L13.949 3.378c-.866-1.5-3.032-1.5-3.898 0L2.697 16.126ZM12 15.75h.007v.008H12v-.008Z" /></svg>',
             exclamationCircle: '<svg class="w-3.5 h-3.5 text-brand-600 inline-block mr-1 -mt-0.5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M12 9v3.75m9-.75a9 9 0 1 1-18 0 9 9 0 0 1 18 0Zm-9 3.75h.008v.008H12v-.008Z" /></svg>',
             check: '<svg class="w-3.5 h-3.5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" /></svg>',
             thumbsUp: '<svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M6.633 10.25c.806 0 1.533-.446 2.031-1.08a9.041 9.041 0 0 1 2.861-2.4c.723-.384 1.35-.956 1.653-1.715a4.498 4.498 0 0 0 .322-1.672V2.75a.75.75 0 0 1 .75-.75 2.25 2.25 0 0 1 2.25 2.25c0 1.152-.26 2.243-.723 3.218-.266.558.107 1.282.725 1.282h3.126c1.026 0 1.945.694 2.054 1.715.045.422.068.85.068 1.285a11.95 11.95 0 0 1-2.649 7.521c-.388.482-.987.729-1.605.729H13.48c-.483 0-.964-.078-1.423-.23l-3.114-1.04a4.501 4.501 0 0 0-1.423-.23H5.907m.726-10.25L5.907 19.5m0 0H3.75A2.25 2.25 0 0 1 1.5 17.25v-7.5A2.25 2.25 0 0 1 3.75 7.5h2.157" /></svg>',
@@ -508,10 +572,8 @@
             } else if (currentFilter === 'recientes') {
                 filteredList.sort((a, b) => b.createdAt - a.createdAt);
             } else if (currentFilter === 'en-desarrollo') {
-                filteredList = filteredList.filter(i => i.estado === 'En desarrollo');
-                filteredList.sort((a, b) => b.votos - a.votos);
-            } else if (currentFilter === 'lanzada') {
-                filteredList = filteredList.filter(i => i.estado === 'Lanzada');
+                filteredList = filteredList.filter(i => i.estado === 'En des                        ist.sort((a, b) => b.votos - a.votos);
+            } else if (currentFilter === 'lanz                         = filteredList.filter(i => i.estado === 'Lanzada');
                 filteredList.sort((a, b) => b.votos - a.votos);
             }
 
@@ -577,7 +639,7 @@
         }
 
         // ---------- Helpers ----------
-        function getStatusBadgeHTML(estado) {
+      nctStatusBadgeHTML(estado) {
             if (estado === 'Lanzada') {
                 return `<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-700 border border-emerald-400/40 text-xs font-bold">
                     <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Lanzada
@@ -641,4 +703,5 @@
         }
     </script>
 </body>
+
 </html>
